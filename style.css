@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey700: hsl(0, 0%, 20%);
+    --Grey800: hsl(0, 0%, 12%);
+    --Grey900: hsl(0, 0%, 8%);
+}
+body {
+    font-size: 0.875rem;
+    font-family: Inter, Georgia;
+    background-color: var(--Grey900);
+    min-height: 100dvh;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr auto auto;
+    justify-items: center;
+    color: var(--White);
+    padding-inline: 1rem;
+}
+.jessica-profile {
+    grid-row: 2;
+    background-color: var(--Grey800);
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    padding: 2.25rem;
+    gap: 1.5rem;
+    border-radius: 0.5rem;
+    max-width: 22.5rem;
+    width: 100%;  
+}
+.profile-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.profile-img {
+    border-radius: 50%;
+    overflow: hidden;
+    width: 100px;
+    height: 100px;
+}
+.profile-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.name-and-location h1 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+.name-and-location p {
+    font-weight: 600;
+    color: var(--Green);
+    text-align: center;
+}
+.bio {
+    font-weight:400;
+    text-align: center;
+
+}
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.links a {
+    display: block;
+    background-color: var(--Grey700);
+    text-align: center;
+    padding: 0.75rem;
+    color: var(--White);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+.links a:hover {
+    background-color: var(--Green);
+    color: var(--Grey900);
+}
+.attribution {
+    grid-row: 3;
+    align-self: center;
+    text-align: center;
+    margin: 1rem 0;
+}
+.attribution a {
+    color: var(--Green);
+    text-decoration: none;
+    transition: all 0.3s ease;
+/* Always put transition directly on the element whose style changes on :hover */
+/* 0.2s text, 
+0.3s button background, 
+0.4s sidebar opening. 
+formula all decimal_seconds ease; 
+exception animation. 
+rule applied to all hover */   
+}
+.attribution a:hover {
+    color: var(--White);
+    text-decoration: underline;
+}
