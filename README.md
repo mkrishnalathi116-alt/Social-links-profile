@@ -24,8 +24,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/mkrishnalathi116-alt/Social-links-profile.git](https://github.com/mkrishnalathi116-alt/Social-links-profile.git)
+- Live Site URL: [https://mkrishnalathi116-alt.github.io/Social-links-profile/](https://mkrishnalathi116-alt.github.io/Social-links-profile/)
 
 ## My process
 
@@ -48,7 +48,7 @@ I use github copilot to debug my code.
 
 ## Author
 
-- Website - [Krishna Lathi](https://www.your-site.com)
+- Website - [Krishna Lathi](https://mkrishnalathi116-alt.github.io/Social-links-profile/)
 - Frontend Mentor - [@mkrishnalathi116-alt](https://www.frontendmentor.io/profile/mkrishnalathi116-alt)
 
 
